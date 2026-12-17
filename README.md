@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Farshad Mousalou</h1>
-<h3 align="center">Software Architect | Senior iOS Engineer | Full-Stack Developer</h3>
+<h3 align="center">iOS Engineer &amp; Software Architect | Bringing thoughtful ideas to life through software</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=farshadmb&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
@@ -22,11 +22,11 @@
 
 ## 👨‍💻 About Me
 
-Results-driven Software Architect and Engineer specializing in iOS development, with professional experience dating back to **2008** and hands-on experience across mobile, backend, and web technologies.
+Hi, I'm Farshad. I've been building software since **2008**, with iOS at the heart of my work. Curiosity has also taken me into mobile, backend, and web development—and I still love turning a challenging idea into something real.
 
-I enjoy solving complex engineering problems, designing maintainable software architectures, building reusable components, and delivering products from initial technical design to production.
+I've always felt there's an artistic side to engineering. Like an artist shaping a piece for an audience, I want each product to do more than simply work: it should feel thoughtful, useful, and bring a little joy to the people using it. I enjoy shaping that experience from the architecture beneath the surface to the details people see and touch.
 
-Throughout my career, I've worked on products in fintech, digital publishing, VPN, ride-hailing, e-commerce, and real-time communication.
+From fintech and digital publishing to VPN, ride-hailing, e-commerce, and real-time communication, I've worked on products for very different needs. Each project is a chance to solve a new problem and create something people can enjoy using.
 
 - 🚀 iOS architect and developer since **2008**.
 - 🍎 Extensive experience with **Swift, Objective-C, and Apple's development ecosystem**.
@@ -37,7 +37,7 @@ Throughout my career, I've worked on products in fintech, digital publishing, VP
 - 🌍 Experienced in publishing applications on the Apple App Store, manually and through automated delivery pipelines.
 - 🤝 Open-source contributor with merged contributions to established upstream repositories.
 
-**Engineering philosophy:** Understand the problem, design for maintainability, keep things simple, and never stop learning. ☕ 
+**How I like to work:** Start with the people and the problem, make thoughtful choices, sweat the details, and keep learning. ☕
 
 ## 🛠️ Technology Stack
 
@@ -146,7 +146,7 @@ Throughout my career, I've worked on products in fintech, digital publishing, VP
 
 ## 🏗️ Architecture & Engineering Best Practices
 
-I care about writing software that is maintainable, testable, extensible, and reliable.
+Good software should be a pleasure to build on, not just something that works today. I aim to make the systems I work on maintainable, testable, extensible, and reliable.
 
 **Architecture & Design**
 - Clean Architecture
@@ -180,9 +180,9 @@ I care about writing software that is maintainable, testable, extensible, and re
 
 ## 🌱 Currently Exploring
 
-Technology never stands still, and neither should we! 🚀
+There's always something new to learn, and that's one of the things I love about this work. 🚀
 
-Currently exploring and deepening my knowledge in:
+Lately, I've been exploring:
 
 - 🤖 **Core ML** — Machine Learning on Apple platforms
 - 🥽 **ARKit** — Augmented Reality development
@@ -190,9 +190,9 @@ Currently exploring and deepening my knowledge in:
 
 ## 🤝 Open-Source Contributions
 
-I enjoy contributing to projects used by the developer community.
+I enjoy giving back to the tools and projects that make life better for developers. It's especially rewarding when a small fix or feature can help people building things of their own.
 
-Some of my contributions have been merged into their upstream repositories:
+Here are a few contributions that have been merged upstream:
 
 | Project | Contribution |
 |---|---|
@@ -200,11 +200,11 @@ Some of my contributions have been merged into their upstream repositories:
 | [Tabman](https://github.com/uias/Tabman) | Contributed Right-to-Left (RTL) language support. |
 | [Google Maps iOS Utilities](https://github.com/googlemaps/google-maps-ios-utils) | Fixed a CocoaPods integration issue involving Objective-C interoperability and bridging-header configuration. |
 
-These contributions are merged into the original repositories and available to their developer communities.
+They're now part of the projects and available to everyone who uses them.
 
 ## ✍️ Blog & Technical Writing
 
-I enjoy sharing practical engineering knowledge, technical solutions, and lessons learned from real-world development challenges.
+I like sharing the things I learn along the way: practical solutions, hard-won lessons, and ideas that might make another developer's day a little easier.
 
 I write about:
 
@@ -243,7 +243,7 @@ I write about:
 
 ## 📫 Contact & Connect
 
-Always happy to connect with fellow engineers, discuss software architecture, exchange ideas, and explore interesting technical challenges.
+I'm always glad to meet fellow engineers, swap ideas, talk through architecture, or dig into an interesting technical challenge. Feel free to reach out.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/farshadmousalou/">
@@ -263,5 +263,5 @@ Always happy to connect with fellow engineers, discuss software architecture, ex
 ---
 
 <p align="center">
-  <i>Building things, solving problems, learning continuously. Happy coding! ☕</i>
+  <i>Making thoughtful things with code, one detail at a time. Happy coding! ☕</i>
 </p>
